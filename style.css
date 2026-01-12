@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  
+  body {
+    background-color: #0f0f0f;
+    color: #fff;
+  }
+  
+  /* HEADER */
+  .header {
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    background: #0f0f0f;
+    border-bottom: 1px solid #222;
+  }
+  
+  .logo {
+    color: #ff0000;
+    font-weight: bold;
+    font-size: 20px;
+  }
+  
+  .header input {
+    width: 40%;
+    padding: 6px 12px;
+    background: #121212;
+    border: 1px solid #303030;
+    border-radius: 20px;
+    color: white;
+  }
+  
+  .profile {
+    width: 32px;
+    height: 32px;
+    background: #555;
+    border-radius: 50%;
+  }
+  
+  /* LAYOUT */
+  .container {
+    display: flex;
+  }
+  
+  /* SIDEBAR */
+  .sidebar {
+    width: 220px;
+    padding: 16px;
+  }
+  
+  .sidebar a {
+    display: block;
+    padding: 10px;
+    margin-bottom: 5px;
+    cursor: pointer;
+    border-radius: 8px;
+  }
+  
+  .sidebar a:hover {
+    background: #222;
+  }
+  
+  /* CONTENT */
+  .content {
+    flex: 1;
+    padding: 16px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 16px;
+  }
+  
+  /* VIDEO CARD */
+  .video {
+    cursor: pointer;
+  }
+  
+  .video img {
+    width: 100%;
+    border-radius: 12px;
+  }
+  
+  .video h3 {
+    font-size: 14px;
+    margin: 8px 0 4px;
+  }
+  
+  .video p {
+    font-size: 12px;
+    color: #aaa;
+  }
+  
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+    .sidebar {
+      display: none;
+    }
+  
+    .header input {
+      width: 60%;
+    }
+  }
+  
